@@ -1,5 +1,5 @@
 return {
-    version = "2.0",
+    version = "2.1",
     customizations = {
         ["jeep"] = {
             paints = {
@@ -498,7 +498,7 @@ return {
                 "stock_flame_mythic", "VIP",
             },
             wheels = {
-                "stock_default", "stock_tire-circuit-green_epic", "stock_tire-circuit-orange_epic",
+                "stock_tire-circuit-green_epic", "stock_tire-circuit-orange_epic",
                 "stock_tire-wave_epic", "stock_tire-abstract_epic",
                 "stock_tire-10y_white_premium", "stock_tire-10y_black_mythic", "stock_tire-6-7-premium",
                 "stock_tire-drak_premium", "stock_tire-flame_mythic", "stock_tire-vip",
@@ -522,14 +522,13 @@ return {
         },
         ["hypercar"] = {
             paints = {
-                "hypercar_red_common", "hypercar_green_common", "hypercar_blue_common", "hypercar_violet_common",
+                "red", "green", "blue", "violet",
                 "hypercar_multicolor_rare", "hypercar_orchid_rare", "hypercar_purpleyellowblue_rare", "hypercar_redblack_rare",
                 "hypercar_cereal_epic", "hypercar_red_epic", "hypercar_splatter-green_epic",
                 "hypercar_splatter-rusty_epic", "hypercar_sunrise_epic",
                 "VIP"
             },
             wheels = {
-                "hypercar_tire-default", "hypercar_tire-vip_premium",
                 "hypercar_tire-green_common", "hypercar_tire-blue_common", 
                 "hypercar_tire-red_common", "hypercar_tire-violet_common",
                 "hypercar_tire-multicolor_rare", "hypercar_tire-orchid_rare", 
