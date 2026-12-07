@@ -1,5 +1,5 @@
 return {
-  version = "1.0",
+  version = "2.0",
   vehicles = {
     {
         id = "jeep",
@@ -1475,7 +1475,47 @@ return {
                 {id = "rocketkart_echo", name = "Echo"},
             },
         },
-        mastery = {}
-    }
+        mastery = {"Kickback", "Overdrive", "Mega Tank", "Extra Part"}
+    },
+        {
+        id = "hypercar",
+        name = "D-FORCER",
+        upgrades = {
+            {id = "hypercar_engine", name = "Engine"},
+            {id = "hypercar_turbo", name = "Turbo"},
+            {id = "hypercar_grip", name = "Grip"},
+            {id = "hypercar_suspension", name = "Suspension"},
+        },
+        parts = {
+            common = {
+                {id = "hypercar_magnet", name = "Magnet"},
+                {id = "hypercar_heavyweight", name = "Heavyweight"},
+                {id = "hypercar_glide", name = "Wings"},
+                {id = "hypercar_air_control", name = "Air Control"},
+                {id = "hypercar_winter_tyres", name = "Winter Tires"},
+            },
+            rare = {
+                {id = "hypercar_start_boost", name = "Start Boost"},
+                {id = "hypercar_wheelie_boost", name = "Wheelie Boost"},
+                {id = "hypercar_fume_boost", name = "Fume Boost"},
+                {id = "hypercar_flip_speed_boost", name = "Flip Boost"},
+            },
+            epic = {
+                {id = "hypercar_perfect_landing_boost", name = "Landing Boost"},
+                {id = "hypercar_turbo_boost", name = "Overcharged Turbo"},
+                {id = "hypercar_afterburner", name = "Afterburner"},
+            },
+            legendary = {
+                {id = "hypercar_fuel_boost", name = "Fuel Boost"},
+                {id = "hypercar_coin_boost", name = "Coin Boost"},
+                {id = "hypercar_nitro", name = "Nitro"},
+            },
+            mythic = {
+                {id = "hypercar_amplifier", name = "Amplifier"},
+                {id = "hypercar_echo", name = "Echo"},
+            },
+        },
+        mastery = {"Overdrive", "Mega Tank", "Extra Part", "Grip Master"}
+    },
 }
 }
